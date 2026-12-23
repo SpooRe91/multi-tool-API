@@ -93,7 +93,7 @@
     "global-dirs": "^3.0.0",
     "got": "^9.6.0",
     "graceful-fs": "^4.2.10",
-    "handlebars": "^4.7.7",
+    "handlebars": "^4.7.10",
     "has": "^1.0.3",
     "has-flag": "^3.0.0",
     "has-symbols": "^1.0.3",
